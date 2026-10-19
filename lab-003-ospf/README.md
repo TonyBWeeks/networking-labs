@@ -17,7 +17,21 @@ PC0 -- Switch0 -- Router0 -- Router1 -- Router2 -- Switch1 -- PC1
  LAN 192.168.10.0/24                          LAN 192.168.20.0/24
 ```
 
-My completed topology screenshot showed all links green. The Packet Tracer project and supporting screenshots are available for upload into this lab folder.
+My completed topology screenshot showed all links green. I saved the working [Packet Tracer project](lab-003-ospf.pkt).
+
+![Completed Lab 003 topology](lab003_topology.png)
+
+### Verification screenshots
+
+- [Router0 OSPF settings](lab003_router0_ospf.png)
+- [Router1 OSPF settings](lab003_router1_ospf.png)
+- [Router1 OSPF adjacency](lab003_router1_neighbor.png)
+- [Router2 routing table and OSPF neighbor](lab003_router2_routes.png)
+- [Router0 learned routes](lab003_router0_routes.png)
+- [PC0 IP configuration](lab003_pc0_ipconfig.png)
+- [PC1 IP configuration](lab003_pc1_ipconfig.png)
+- [PC0 to PC1 successful ping](lab003_pc0_to_pc1_ping.png)
+- [Traceroute from PC0 to PC1](lab003_traceroute.png)
 
 ## Addressing
 

@@ -2,7 +2,7 @@
 
 **Platform:** Cisco Packet Tracer  
 **Repository:** `TonyBWeeks/networking-labs`  
-**Lab file:** [`week1_lab1_routeronastick.pkt`](../week1_lab1_routeronastick.pkt)  
+**Lab file:** [`week1_lab1_routeronastick.pkt`](week1_lab1_routeronastick.pkt)  
 **Status:** Verified — PC0 successfully pinged PC1 (4/4 replies)
 
 ## Objective
@@ -11,7 +11,7 @@ Configure two VLANs on a Cisco Layer 2 switch and enable communication between t
 
 ## Topology
 
-![Network topology](../network-topology.png)
+![Network topology](network-topology.png)
 
 
 ```text

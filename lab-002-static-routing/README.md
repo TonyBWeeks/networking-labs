@@ -3,7 +3,7 @@
 **Platform:** Cisco Packet Tracer  
 **Devices:** Two Cisco 2911 routers, two Cisco 2960-24TT switches, and two PCs  
 **Status:** Verified bidirectional end-to-end ICMP connectivity (4/4 packets received in each direction)  
-**Project file:** [week1_lab2_staticrouting.pkt](../week1_lab2_staticrouting.pkt) (uploaded to this repository)
+**Project file:** [week1_lab2_staticrouting.pkt](week1_lab2_staticrouting.pkt) (uploaded to this repository)
 
 ## Objective
 
@@ -11,7 +11,7 @@ Connect two distinct IPv4 LANs over a point-to-point routed link, configure reci
 
 ## Topology
 
-![Lab 002 Packet Tracer topology](../lab002_topology.png)
+![Lab 002 Packet Tracer topology](lab002_topology.png)
 
 
 ```text
@@ -40,7 +40,7 @@ Router interface addresses and up/up states were captured with `show ip interfac
 
 ## Router0 — routing evidence
 
-![Router0 interfaces and routing table](../lab002_router0_interfaces_routes.png)
+![Router0 interfaces and routing table](lab002_router0_interfaces_routes.png)
 
 
 ```text
@@ -58,7 +58,7 @@ The **S** route sends traffic for LAN 2 to Router1 (`10.0.0.2`).
 
 ## Router1 — routing evidence
 
-![Router1 interfaces and routing table](../lab002_router1_interfaces_routes.png)
+![Router1 interfaces and routing table](lab002_router1_interfaces_routes.png)
 
 
 ```text
@@ -90,15 +90,15 @@ ip route 192.168.10.0 255.255.255.0 10.0.0.1
 
 **PC0 address and gateway:**
 
-![PC0 ipconfig output](../lab002_pc0_ipconfig.png)
+![PC0 ipconfig output](lab002_pc0_ipconfig.png)
 
 **PC0 to PC1:**
 
-![PC0 successful ping to PC1](../lab002_pc0_ping.png)
+![PC0 successful ping to PC1](lab002_pc0_ping.png)
 
 **PC1 address, gateway and reverse ping:**
 
-![PC1 ipconfig and ping to PC0](../lab002_pc1_ipconfig_ping.png)
+![PC1 ipconfig and ping to PC0](lab002_pc1_ipconfig_ping.png)
 
 
 | Source | Destination | ICMP packets | Result |
