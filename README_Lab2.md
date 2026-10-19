@@ -3,13 +3,16 @@
 **Platform:** Cisco Packet Tracer  
 **Devices:** Two Cisco 2911 routers, two Cisco 2960-24TT switches, and two PCs  
 **Status:** Verified bidirectional end-to-end ICMP connectivity (4/4 packets received in each direction)  
-**Project file:** `week1_lab2_staticrouting.pkt` (original file supplied for this lab; repository upload pending)
+**Project file:** [week1_lab2_staticrouting.pkt](week1_lab2_staticrouting.pkt) (uploaded to this repository)
 
 ## Objective
 
 Connect two distinct IPv4 LANs over a point-to-point routed link, configure reciprocal IPv4 static routes on both routers, and verify traffic can traverse the routed topology in both directions. Use Cisco IOS interface and route displays plus PC `ipconfig` and `ping` to demonstrate the result.
 
 ## Topology
+
+![Lab 002 Packet Tracer topology](lab002_topology.png)
+
 
 ```text
 PC0 --- Switch0 --- Router0 ===== Router1 --- Switch1 --- PC1
@@ -37,6 +40,9 @@ Router interface addresses and up/up states were captured with `show ip interfac
 
 ## Router0 — routing evidence
 
+![Router0 interfaces and routing table](lab002_router0_interfaces_routes.png)
+
+
 ```text
 GigabitEthernet0/0  192.168.10.1  up  up
 GigabitEthernet0/1  10.0.0.1      up  up
@@ -51,6 +57,9 @@ S 192.168.20.0/24   [1/0] via 10.0.0.2
 The **S** route sends traffic for LAN 2 to Router1 (`10.0.0.2`).
 
 ## Router1 — routing evidence
+
+![Router1 interfaces and routing table](lab002_router1_interfaces_routes.png)
+
 
 ```text
 GigabitEthernet0/0  10.0.0.2      up  up
@@ -78,6 +87,19 @@ ip route 192.168.10.0 255.255.255.0 10.0.0.1
 ```
 
 ## End-to-end verification
+
+**PC0 address and gateway:**
+
+![PC0 ipconfig output](lab002_pc0_ipconfig.png)
+
+**PC0 to PC1:**
+
+![PC0 successful ping to PC1](lab002_pc0_ping.png)
+
+**PC1 address, gateway and reverse ping:**
+
+![PC1 ipconfig and ping to PC0](lab002_pc1_ipconfig_ping.png)
+
 
 | Source | Destination | ICMP packets | Result |
 |---|---|---|---|
