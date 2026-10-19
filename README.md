@@ -18,3 +18,8 @@ Two Cisco routers connect separate IPv4 LANs through a 10.0.0.0/30 transit netwo
 
 - [Lab 002 technical documentation](README_Lab2.md)
 
+## Lab 003 — OSPF Dynamic Routing Across Three Routers
+
+Three Cisco routers connect two IPv4 LANs using OSPF area 0. Verified FULL neighbor relationships, learned remote networks, successful two-way PC ping tests (4/4 replies each), and a four-hop traceroute. Documented troubleshooting of initial host addressing and a DNS-field/default-gateway mix-up.
+
+- [Lab 003 technical documentation](README_Lab3.md)
