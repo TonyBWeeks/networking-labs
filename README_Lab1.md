@@ -116,11 +116,11 @@ Packets: Sent = 4, Received = 4, Lost = 0 (0% loss)
 
 ## Troubleshooting Experience
 
-**Problem reported during the original lab:** A cabling issue affected connectivity on the path between PC0 and the router (through Switch0).
+**Problem I encountered:** I had a cabling issue affecting connectivity along the path between PC0 and the router through Switch0.
 
-**Resolution:** The cabling issue was corrected during the exercise. Subsequent configuration checks and the successful PC0-to-PC1 ping verified that inter-VLAN communication was working.
+**How I resolved it:** I corrected the cabling issue, checked the configuration, and confirmed inter-VLAN communication with a successful PC0-to-PC1 ping.
 
-**Lesson:** Start diagnosis with the physical links and interface status (OSI Layer 1) before proceeding to VLAN assignments, trunking, IP addressing, and Layer 3 routing. The precise original cable error was not preserved, so this report does not claim a specific cable type or port mismatch.
+**What I learned:** I should check physical connections and interface status (OSI Layer 1) before moving to VLAN assignments, trunking, IP addressing, and Layer 3 routing. I did not preserve the exact original cable error, so I cannot identify a specific cable type or port mismatch from the evidence.
 
 ## How Router-on-a-Stick Works
 
