@@ -11,3 +11,10 @@ Configured VLAN 10 and VLAN 20, a switch trunk, and router subinterfaces for int
 - [Cisco Packet Tracer lab file](week1_lab1_routeronastick.pkt)
 
 These labs use simulated network environments, not production infrastructure.
+
+## Lab 002 — Static Routing Between Two LANs
+
+Two Cisco routers connect separate IPv4 LANs through a 10.0.0.0/30 transit network. Verified reciprocal static routes and successful ping tests in both directions (4/4 replies per direction). The lab includes an addressing-error troubleshooting case.
+
+- [Lab 002 technical documentation](README_Lab2.md)
+
