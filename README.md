@@ -1,25 +1,21 @@
 # Networking Labs
 
-Hands-on networking labs covering Cisco routing, switching, TCP/IP, subnetting, and network troubleshooting.
+I document my hands-on Cisco Packet Tracer routing, switching, TCP/IP, subnetting, and troubleshooting exercises here. Each lab has its own folder so project files, screenshots, and technical notes stay together.
 
-## Lab 001 — Router-on-a-Stick Inter-VLAN Routing
+## Lab Portfolio
 
-Configured VLAN 10 and VLAN 20, a switch trunk, and router subinterfaces for inter-VLAN routing in Cisco Packet Tracer. Documented physical-link troubleshooting, IOS verification, and a successful PC0-to-PC1 ping (4/4 replies).
+| Lab | Topic | Documentation |
+|---|---|---|
+| 001 | Router-on-a-Stick / Inter-VLAN Routing | [Lab 001](lab-001-router-on-a-stick/README.md) |
+| 002 | Static Routing Between Two LANs | [Lab 002](lab-002-static-routing/README.md) |
+| 003 | OSPF Dynamic Routing Across Three Routers | [Lab 003](lab-003-ospf/README.md) |
 
-- [Lab 001 technical documentation](README_Lab1.md)
-- [Network topology screenshot](network-topology.png)
-- [Cisco Packet Tracer lab file](week1_lab1_routeronastick.pkt)
+### Lab 003 result
 
-These labs use simulated network environments, not production infrastructure.
+I configured three routers to exchange routes using OSPF area 0. I verified FULL OSPF neighbors, learned remote networks, successful ping tests between PC0 and PC1 in both directions, and a four-hop traceroute. During troubleshooting, I corrected endpoint IP settings and a default gateway mistakenly entered in the DNS server field.
 
-## Lab 002 — Static Routing Between Two LANs
+### Repository organization
 
-Two Cisco routers connect separate IPv4 LANs through a 10.0.0.0/30 transit network. Verified reciprocal static routes and successful ping tests in both directions (4/4 replies per direction). The lab includes an addressing-error troubleshooting case.
+Each lab's documentation is maintained in its numbered folder. Historical files and the original root-level READMEs from earlier work have been preserved to avoid accidental loss while I consolidate project files and screenshots into their corresponding folders.
 
-- [Lab 002 technical documentation](README_Lab2.md)
-
-## Lab 003 — OSPF Dynamic Routing Across Three Routers
-
-Three Cisco routers connect two IPv4 LANs using OSPF area 0. Verified FULL neighbor relationships, learned remote networks, successful two-way PC ping tests (4/4 replies each), and a four-hop traceroute. Documented troubleshooting of initial host addressing and a DNS-field/default-gateway mix-up.
-
-- [Lab 003 technical documentation](README_Lab3.md)
+These labs use simulated networks in Cisco Packet Tracer, not production infrastructure.
