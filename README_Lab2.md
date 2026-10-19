@@ -110,17 +110,17 @@ Both ping captures returned four replies, each with `TTL=126` and reported respo
 
 ## Troubleshooting experience
 
-During the exercise, connectivity initially failed. The learner revisited the addressing on Router0 and reported identifying and correcting an incorrect router address. The verified final interface addresses and reciprocal routes are recorded above; successful bidirectional pings were captured afterward.
+During this exercise, I encountered a connectivity failure between the two networks. As I worked through the problem, I returned to Router0's IP addressing, identified an incorrect router address, and corrected it. I then verified the final interface addresses and static routes, and confirmed successful connectivity with ping tests in both directions.
 
-**Evidence limit:** The exact incorrect original address, the original failed-ping output, and the command used for correction were not preserved. No specific typo or detailed correction sequence is asserted here.
+**What I did not capture:** I did not save the original incorrect address, the failed-ping output, or the exact correction command. I have therefore documented the fault and the verified result without guessing at those missing details.
 
 ### Lessons learned
 
-- A working physical link does not by itself establish end-to-end IP reachability.
-- Inspect `show ip interface brief` and `show ip route` to distinguish interface/addressing failures from missing routes.
-- Static routing between LANs needs both the forward route and a return path.
-- Validate the PCs' addresses and default gateways, then test from both endpoints.
-- Preserve failed-state evidence in future labs to make troubleshooting documentation more reproducible.
+- I learned that an active physical link does not guarantee end-to-end IP connectivity.
+- I used `show ip interface brief` and `show ip route` to review interface addressing and routing information.
+- I confirmed that static routing between LANs requires a forward route and a return path.
+- I verified the PCs' IP settings and tested connectivity from both endpoints.
+- In future labs, I will capture the initial failed state to document my troubleshooting process more precisely.
 
 ## Verification commands
 
