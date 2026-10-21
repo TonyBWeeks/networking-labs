@@ -9,14 +9,19 @@ I document my hands-on Cisco Packet Tracer routing, switching, TCP/IP, subnettin
 | 001 | Router-on-a-Stick / Inter-VLAN Routing | [Lab 001](lab-001-router-on-a-stick/README.md) |
 | 002 | Static Routing Between Two LANs | [Lab 002](lab-002-static-routing/README.md) |
 | 003 | OSPF Dynamic Routing Across Three Routers | [Lab 003](lab-003-ospf/README.md) |
+| 004 | Centralized DHCP and DHCP Relay | [Lab 004](lab-004-dhcp-relay/README.md) |
+| 005 | Single-Area OSPF, Troubleshooting, and Failover | [Lab 005](lab-005-ospf-single-area/README.md) |
 
 ### Lab 003 result
 
 I configured three routers to exchange routes using OSPF area 0. I verified FULL OSPF neighbors, learned remote networks, successful ping tests between PC0 and PC1 in both directions, and a four-hop traceroute. During troubleshooting, I corrected endpoint IP settings and a default gateway mistakenly entered in the DNS server field.
+
+### Lab 005 result
+
+I configured a redundant three-router OSPF Area 0 topology. I diagnosed incorrect cabling, swapped PC addressing, and an incorrect OSPF wildcard mask. After verifying full neighbor adjacencies and end-to-end connectivity, I shut down the direct R0–R2 interface, verified an alternative route through R1, then restored the interface and verified the lower-cost route returned.
 
 ### Repository organization
 
 Each lab's documentation is maintained in its numbered folder. Historical files and the original root-level READMEs from earlier work have been preserved to avoid accidental loss while I consolidate project files and screenshots into their corresponding folders.
 
 These labs use simulated networks in Cisco Packet Tracer, not production infrastructure.
-| 004 | Centralized DHCP and DHCP Relay | [Lab 004](lab-004-dhcp-relay/README.md) |
