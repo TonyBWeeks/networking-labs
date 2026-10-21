@@ -2,7 +2,7 @@
 
 **Platform:** Cisco Packet Tracer  
 **Devices:** Two Cisco 2911 routers, two Cisco 2960-24TT switches, two PCs, one Server-PT  
-**Status:** DHCP and end-to-end connectivity verified in screenshots. Packet Tracer project and topology screenshot have been saved locally and await upload into this folder.
+**Status:** Complete — DHCP and end-to-end connectivity verified. Packet Tracer project and topology screenshot are included in this folder.
 
 ## Objective
 
@@ -17,6 +17,10 @@ PC0 -- Switch0 -- Router0 -- Router1 -- Switch1 -- PC1
 ```
 
 The completed topology screenshot showed green links throughout.
+
+![Lab 004 completed topology](lab-004%20topology.png)
+
+[Open the Cisco Packet Tracer project](lab-004-dhcp-relay.pkt)
 
 ## Addressing plan
 
