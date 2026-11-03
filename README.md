@@ -11,6 +11,7 @@ I document my hands-on Cisco Packet Tracer routing, switching, TCP/IP, subnettin
 | 003 | OSPF Dynamic Routing Across Three Routers | [Lab 003](lab-003-ospf/README.md) |
 | 004 | Centralized DHCP and DHCP Relay | [Lab 004](lab-004-dhcp-relay/README.md) |
 | 005 | Single-Area OSPF, Troubleshooting, and Failover | [Lab 005](lab-005-ospf-single-area/README.md) |
+| 006 | Layer 3 Switching and Inter-VLAN Routing | [Lab 006](lab-006-layer3-switching-intervlan-routing/README.md) |
 
 ### Lab 003 result
 
@@ -19,6 +20,10 @@ I configured three routers to exchange routes using OSPF area 0. I verified FULL
 ### Lab 005 result
 
 I configured a redundant three-router OSPF Area 0 topology. I diagnosed incorrect cabling, swapped PC addressing, and an incorrect OSPF wildcard mask. After verifying full neighbor adjacencies and end-to-end connectivity, I shut down the direct R0–R2 interface, verified an alternative route through R1, then restored the interface and verified the lower-cost route returned.
+
+### Lab 006 result
+
+I configured a Cisco 3560 multilayer switch with three SVIs and directly connected routes for VLANs 10, 20, and 30. I tested inter-VLAN communication, diagnosed an incorrect PC IPv4 address and a misassigned access port on the Servers switch, and saved the configurations on all four switches.
 
 ### Repository organization
 
