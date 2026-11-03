@@ -59,7 +59,20 @@ Each access switch was configured with the appropriate access VLAN on the uplink
 VLAN segmentation, Cisco IOS CLI, SVI/default gateway setup, Layer 3 switching, directly connected routing, CDP, STP, ARP, MAC address learning, systematic fault isolation, and configuration persistence.
 
 ## Artifacts
-- `lab-006-layer3-switching-intervlan-routing.pkt` — Cisco Packet Tracer project (to be added).
-- `screenshots/` — topology and verification screenshots (to be added).
+- [Cisco Packet Tracer project](lab-006-layer3-switching-intervlan-routing.pkt) — saved working topology and device configurations.
+- [Topology](screenshots/topology.png)
+- [Routing table](screenshots/routing-table.png)
+- [Management gateway ping](screenshots/management-gateway-ping.png)
+- [Servers-to-Users ping](screenshots/servers-to-users-ping.png)
+
+### Visual verification
+
+![Lab 006 topology](screenshots/topology.png)
+
+![Inter-VLAN routing table](screenshots/routing-table.png)
+
+![Gateway ping](screenshots/management-gateway-ping.png)
+
+![Inter-VLAN ping](screenshots/servers-to-users-ping.png)
 
 *All infrastructure in this project is simulated in Cisco Packet Tracer.*
