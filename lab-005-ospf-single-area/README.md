@@ -24,7 +24,7 @@ I built a three-router triangular topology with a separate LAN behind each route
 R1 G0/0 ---- SW2 ---- PC2
 ```
 
-![Completed Lab 005 topology](lab-005%20topology.png)
+![Completed Lab 005 topology](screenshots/lab-005-topology.png)
 
 [Open Packet Tracer project](lab-005-ospf-single-area.pkt)
 
