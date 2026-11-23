@@ -12,6 +12,8 @@ I document my hands-on Cisco Packet Tracer routing, switching, TCP/IP, subnettin
 | 004 | Centralized DHCP and DHCP Relay | [Lab 004](lab-004-dhcp-relay/README.md) |
 | 005 | Single-Area OSPF, Troubleshooting, and Failover | [Lab 005](lab-005-ospf-single-area/README.md) |
 | 006 | Layer 3 Switching and Inter-VLAN Routing | [Lab 006](lab-006-layer3-switching-intervlan-routing/README.md) |
+| 007 | VLAN Trunking with 802.1Q | [Lab 007](lab-007-vlan-trunking-8021q/README.md) |
+| 008 | Extended ACL Network Security | [Lab 008](lab-008-extended-acl-network-security/README.md) |
 
 ### Lab 003 result
 
@@ -24,6 +26,10 @@ I configured a redundant three-router OSPF Area 0 topology. I diagnosed incorrec
 ### Lab 006 result
 
 I configured a Cisco 3560 multilayer switch with three SVIs and directly connected routes for VLANs 10, 20, and 30. I tested inter-VLAN communication, diagnosed an incorrect PC IPv4 address and a misassigned access port on the Servers switch, and saved the configurations on all four switches.
+
+### Lab 008 result
+
+I built a three-VLAN network with router-on-a-stick routing and inbound extended ACL filtering for Employee VLAN traffic. I verified employee HTTP access to the server while employee pings to the server and Administration network were blocked. I also troubleshot an administratively shut router interface that initially prevented trunk operation.
 
 ### Repository organization
 
