@@ -17,6 +17,12 @@ I document my hands-on Cisco Packet Tracer routing, switching, TCP/IP, subnettin
 | 009 | IPv4 Subnetting and VLSM | [Lab 009](lab-009-vlsm/README.md) |
 | 010 | Spanning Tree Protocol and Layer 2 Failover | [Lab 010](lab-010-stp/README.md) |
 
+## IT Equipment Coordinator Portfolio
+
+| Lab | Topic | Documentation |
+|---|---|---|
+| IT 001 | Equipment Inventory and Deployment | [IT Lab 001](it-lab-001-asset-inventory/README.md) |
+
 ### Lab 003 result
 
 I configured three routers to exchange routes using OSPF area 0. I verified FULL OSPF neighbors, learned remote networks, successful ping tests between PC0 and PC1 in both directions, and a four-hop traceroute. During troubleshooting, I corrected endpoint IP settings and a default gateway mistakenly entered in the DNS server field.
@@ -37,4 +43,4 @@ I built a three-VLAN network with router-on-a-stick routing and inbound extended
 
 Each lab's documentation is maintained in its numbered folder. Historical files and the original root-level READMEs from earlier work have been preserved to avoid accidental loss while I consolidate project files and screenshots into their corresponding folders.
 
-These labs use simulated networks in Cisco Packet Tracer, not production infrastructure.
+These labs use simulated networks in Cisco Packet Tracer and simulated IT equipment records, not production infrastructure.
