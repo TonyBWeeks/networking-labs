@@ -14,6 +14,7 @@ I document my hands-on Cisco Packet Tracer routing, switching, TCP/IP, subnettin
 | 006 | Layer 3 Switching and Inter-VLAN Routing | [Lab 006](lab-006-layer3-switching-intervlan-routing/README.md) |
 | 007 | VLAN Trunking with 802.1Q | [Lab 007](lab-007-vlan-trunking-8021q/README.md) |
 | 008 | Extended ACL Network Security | [Lab 008](lab-008-extended-acl-network-security/README.md) |
+| 009 | IPv4 Subnetting and VLSM | [Lab 009](lab-009-vlsm/README.md) |
 | 010 | Spanning Tree Protocol and Layer 2 Failover | [Lab 010](lab-010-stp/README.md) |
 
 ### Lab 003 result
