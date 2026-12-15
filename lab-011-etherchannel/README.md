@@ -28,7 +28,10 @@ Configure and validate redundant Layer 2 switch connectivity using EtherChannel 
 | `show lacp neighbor` | Displays LACP partner information on supported devices. |
 
 ## Deliverables
-The Packet Tracer project and topology screenshot are pending upload. Intended filenames: `Lab-011-EtherChannel.pkt` and `Lab-011-Topology.webp`.
+- [Download the Cisco Packet Tracer project](Lab-011-EtherChannel.pkt)
+- [View the network topology](Lab-011-Topology.png)
+
+![Lab 011 network topology](Lab-011-Topology.png)
 
 ## Key takeaway
 EtherChannel combines physical links into one logical link, providing redundancy and aggregate bandwidth. STP treats the bundle as a logical interface, while LACP negotiates compatible member links. VLAN isolation remains in place unless inter-VLAN routing is configured.
