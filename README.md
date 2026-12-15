@@ -16,6 +16,7 @@ I document my hands-on Cisco Packet Tracer routing, switching, TCP/IP, subnettin
 | 008 | Extended ACL Network Security | [Lab 008](lab-008-extended-acl-network-security/README.md) |
 | 009 | IPv4 Subnetting and VLSM | [Lab 009](lab-009-vlsm/README.md) |
 | 010 | Spanning Tree Protocol and Layer 2 Failover | [Lab 010](lab-010-stp/README.md) |
+| 011 | EtherChannel with LACP and Link Failover | [Lab 011](lab-011-etherchannel/README.md) |
 
 ## IT Equipment Coordinator Portfolio
 
