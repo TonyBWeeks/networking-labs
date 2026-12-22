@@ -8,7 +8,7 @@ I built a 32-device fulfillment center in Cisco Packet Tracer. The operational g
 
 ![Packing, Administration and Shipping switches with six wireless scanners associated to the Administration access point](Lab-013-Topology.webp)
 
-The screenshot shows all six simulated scanners associated with AP ADMIN during the wireless test. The second Packing printer is labeled `PACK_PR-2` in the diagram and uses the DNS name `pack-pr02.fc.test`.
+The screenshot shows all six simulated scanners associated with AP ADMIN during the wireless test.
 
 ## Network design
 
