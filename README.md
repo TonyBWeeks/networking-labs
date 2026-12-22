@@ -18,6 +18,7 @@ I document my hands-on Cisco Packet Tracer routing, switching, TCP/IP, subnettin
 | 010 | Spanning Tree Protocol and Layer 2 Failover | [Lab 010](lab-010-stp/README.md) |
 | 011 | EtherChannel with LACP and Link Failover | [Lab 011](lab-011-etherchannel/README.md) |
 | 012 | Inter-VLAN Routing and DHCP | [Lab 012](lab-012-inter-vlan-routing-dhcp/README.md) |
+| 013 | Fulfillment Center Network and Secure Switch Management | [Lab 013](lab-013-fulfillment-center-network/README.md) |
 
 ## IT Equipment Coordinator Portfolio
 
