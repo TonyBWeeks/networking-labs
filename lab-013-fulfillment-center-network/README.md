@@ -2,6 +2,14 @@
 
 I built a 32-device fulfillment center in Cisco Packet Tracer. The operational goal was to let staff reach shared printers across departments while restricting switch administration to the Administration subnet.
 
+## Project files
+
+[Download the Cisco Packet Tracer project](Lab-013-Fulfillment-Center-Network.pkt) · [View the full-size topology](Lab-013-Topology.webp)
+
+![Packing, Administration and Shipping switches with six wireless scanners associated to the Administration access point](Lab-013-Topology.webp)
+
+The screenshot shows all six simulated scanners associated with AP ADMIN during the wireless test. The second Packing printer is labeled `PACK_PR-2` in the diagram and uses the DNS name `pack-pr02.fc.test`.
+
 ## Network design
 
 One Cisco 2911 router, three 2960-24TT switches, one server, three access points, 12 workstations, six printers and six tablets simulating scanners make up the lab.
