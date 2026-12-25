@@ -19,6 +19,7 @@ I document my hands-on Cisco Packet Tracer routing, switching, TCP/IP, subnettin
 | 011 | EtherChannel with LACP and Link Failover | [Lab 011](lab-011-etherchannel/README.md) |
 | 012 | Inter-VLAN Routing and DHCP | [Lab 012](lab-012-inter-vlan-routing-dhcp/README.md) |
 | 013 | Standard IPv4 ACLs | [Lab 013](lab-013-standard-ipv4-acl/README.md) |
+| 014 | Extended IPv4 ACLs | [Lab 014](lab-014-extended-ipv4-acl/README.md) |
 
 ## IT Equipment Coordinator Portfolio
 
