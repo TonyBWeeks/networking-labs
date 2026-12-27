@@ -1,3 +1,7 @@
+![Tony Weeks — Network Engineering Labs](assets/portfolio-banner.jpg)
+
+[IT Equipment Coordinator Labs](https://github.com/TonyBWeeks/it-equipment-coordinator-labs) · [Tony Weeks](https://github.com/TonyBWeeks)
+
 # Networking Labs
 
 I document my hands-on Cisco Packet Tracer routing, switching, TCP/IP, subnetting, and troubleshooting exercises here. Each lab has its own folder so project files, screenshots, and technical notes stay together.
@@ -26,6 +30,8 @@ I document my hands-on Cisco Packet Tracer routing, switching, TCP/IP, subnettin
 | Lab | Topic | Documentation |
 |---|---|---|
 | IT 001 | Equipment Inventory and Deployment | [IT Lab 001](it-lab-001-asset-inventory/README.md) |
+
+## Networking lab results
 
 ### Lab 003 result
 
