@@ -26,12 +26,6 @@ I document my hands-on Cisco Packet Tracer routing, switching, TCP/IP, subnettin
 | 014 | Extended IPv4 ACLs | [Lab 014](lab-014-extended-ipv4-acl/README.md) |
 | 015 | NAT Overload and Port Address Translation | [Lab 015](lab-015-nat-pat/README.md) |
 
-## IT Equipment Coordinator Portfolio
-
-| Lab | Topic | Documentation |
-|---|---|---|
-| IT 001 | Equipment Inventory and Deployment | [IT Lab 001](it-lab-001-asset-inventory/README.md) |
-
 ## Networking lab results
 
 ### Lab 003 result
