@@ -24,6 +24,7 @@ I document my hands-on Cisco Packet Tracer routing, switching, TCP/IP, subnettin
 | 012 | Inter-VLAN Routing and DHCP | [Lab 012](lab-012-inter-vlan-routing-dhcp/README.md) |
 | 013 | Standard IPv4 ACLs | [Lab 013](lab-013-standard-ipv4-acl/README.md) |
 | 014 | Extended IPv4 ACLs | [Lab 014](lab-014-extended-ipv4-acl/README.md) |
+| 015 | NAT Overload and Port Address Translation | [Lab 015](lab-015-nat-pat/README.md) |
 
 ## IT Equipment Coordinator Portfolio
 
@@ -48,6 +49,10 @@ I configured a Cisco 3560 multilayer switch with three SVIs and directly connect
 ### Lab 008 result
 
 I built a three-VLAN network with router-on-a-stick routing and inbound extended ACL filtering for Employee VLAN traffic. I verified employee HTTP access to the server while employee pings to the server and Administration network were blocked. I also troubleshot an administratively shut router interface that initially prevented trunk operation.
+
+### Lab 015 result
+
+I verified that three PCs shared one outside address while accessing the same web server. The [PAT translation table](lab-015-nat-pat/README.md#what-the-router-recorded) shows how R1 kept the three connections separate.
 
 ### Repository organization
 
